@@ -2,7 +2,7 @@
   "name": "DashboardMyExtras",
   "type": "plugin",
   "name_in_evo": "DashboardMyExtras",
-  "category": "Manager",
+  "category": "Widgets",
   "description": "MyExtras Dashboard widget: lists the extras with available updates (requires MyExtras 1.7.1 or later)",
   "author": "Nicola1971",
   "image": "assets/plugins/dashboardmyextras/thumb.webp"
