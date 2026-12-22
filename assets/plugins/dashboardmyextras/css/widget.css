@@ -1,0 +1,12 @@
+/* DashboardMyExtras: widget della dashboard. Tabella e pulsante usano gli stili del manager, anche nel tema scuro. */
+.dme-hidden { display: none !important; }
+#dashboardmyextras .dme-list { max-height: 320px; overflow-y: auto; }
+#dashboardmyextras .dme-none { margin: 0; padding: 1rem 1.25rem 0; }
+#dashboardmyextras .dme-foot { padding: .75rem 1.25rem; }
+#dashboardmyextras .dme-foot small { margin-left: .5rem; opacity: .7; }
+#dashboardmyextras .dme-cog { float: right; }
+/* a mezza larghezza la tabella resta intera anche su schermi stretti: titoli su due righe, date su una */
+#dashboardmyextras .dme-list th { white-space: normal; vertical-align: bottom; }
+#dashboardmyextras .dme-list th, #dashboardmyextras .dme-list td { padding-left: .5rem; padding-right: .5rem; }
+#dashboardmyextras .dme-list th:first-child, #dashboardmyextras .dme-list td:first-child { padding-left: 1rem; }
+#dashboardmyextras .dme-list td:last-child { white-space: nowrap; }
